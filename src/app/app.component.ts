@@ -19,7 +19,7 @@ import  {FormsModule} from '@angular/forms';
   imports: [MatInputModule,MatFormFieldModule,FormsModule, MatDividerModule, MatIconModule, MatButtonModule]
 })
 
-export class VehicleInputComponent {
+export class VehicleInputComponent{
 
   vehicle: Vehicle = new Vehicle();
 
