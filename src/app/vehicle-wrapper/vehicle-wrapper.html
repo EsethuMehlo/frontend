@@ -1,0 +1,9 @@
+<p>
+  <app-vehicle-edit *ngIf ="editable == true"
+                       (editItemEvent)="handleSaveEdition($event)"
+                       [vehicle]="vehicle"/>
+  <app-vehicle-display *ngIf ="editable == false"
+                       (removeItemEvent)="removeItemEvent.edit($event)"
+                       (editItemEvent) ="handleEditClick()"
+                       [vehicle]="vehicle"/>
+</p>
